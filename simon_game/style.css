@@ -1,0 +1,51 @@
+body{
+    text-align: center;
+    background-color: #FDF3E7;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1,h3{
+    margin: 1rem;
+}
+
+.btn{
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 20%;
+    margin: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.Lavender{
+    background-color: #C68EFD;
+}
+.Salmon{
+    background-color: #FF9A9A;
+}
+.Teal{
+    background-color: #48A6A7;
+}
+.Olive{
+    background-color: #618F51;
+}
+
+.flash{
+    background-color: white;
+}
+
+.userFlash{
+    background-color: green;
+}
+
